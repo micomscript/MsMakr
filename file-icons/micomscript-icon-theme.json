@@ -1,0 +1,20 @@
+{
+  "iconDefinitions": {
+    "mslIcon": {
+      "iconPath": "msl-icon.svg"
+    }
+  },
+  "fileExtensions": {
+    "msl": "mslIcon"
+  },
+  "light": {
+    "fileExtensions": {
+      "msl": "mslIcon"
+    }
+  },
+  "dark": {
+    "fileExtensions": {
+      "msl": "mslIcon"
+    }
+  }
+}

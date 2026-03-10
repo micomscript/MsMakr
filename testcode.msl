@@ -1,0 +1,12 @@
+var led = Output(2)
+
+function branch() {
+    times(5) { //conectted to 5 times
+        led.high()
+        delay(500)
+        led.low()
+        delay(500)
+    }
+}
+
+branch()
